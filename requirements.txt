@@ -1,0 +1,7 @@
+playwright
+requests
+googlesearch-python
+openpyxl
+python-dotenv
+yagmail
+pyinstaller
